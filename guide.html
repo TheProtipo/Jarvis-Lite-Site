@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Guide — Jarvis Lite</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header><div class="wrap">
+<a class="brand" href="index.html">Jarvis Lite</a>
+<nav aria-label="Pages"><a href="index.html">Accueil</a><a href="guide.html" aria-current="page">Guide</a><a href="confidentialite.html">Confidentialité</a><a href="conditions.html">Conditions</a></nav>
+</div></header>
+<main id="contenu" class="wrap prose">
+<p class="eyebrow">Guide</p>
+<h1>Le studio et TikTok Sandbox</h1>
+<p class="lead">Une méthode de travail avec le studio, puis le parcours de connexion TikTok en cours de configuration.</p>
+
+<h2>1. Travailler dans le studio</h2>
+<ol>
+<li><strong>Priorités :</strong> inscrivez les quelques tâches qui comptent pour la période à venir.</li>
+<li><strong>Notes :</strong> consignez idées, angles et brouillons à reprendre.</li>
+<li><strong>Planification :</strong> transformez les idées retenues en vidéos à préparer, dans l’ordre voulu.</li>
+<li><strong>Analyse manuelle :</strong> saisissez vous-même les chiffres et observations à suivre, puis ajustez vos priorités.</li>
+</ol>
+<p>Les saisies manuelles sont conservées localement. Elles sont distinctes des résultats lus depuis TikTok.</p>
+
+<h2>2. Connexion TikTok (Sandbox)</h2>
+<p class="note"><strong>Statut : en cours de configuration.</strong> Aucune approbation de TikTok n’est annoncée. Les étapes ci-dessous décrivent le fonctionnement visé et peuvent ne pas encore être disponibles. Dans le Sandbox, seuls les comptes autorisés comme comptes de test peuvent se connecter.</p>
+<p>La connexion utilise <strong>Login Kit pour application de bureau</strong> et demande trois autorisations :</p>
+<ul>
+<li><code>user.info.basic</code> : informations de base du profil, dont le nom affiché ;</li>
+<li><code>user.info.stats</code> : compteurs du profil ;</li>
+<li><code>video.list</code> : liste des vidéos publiques.</li>
+</ul>
+<ol>
+<li>Lancez la connexion depuis l’application.</li>
+<li>Sur la page de TikTok, vérifiez le compte et les autorisations demandées, puis acceptez ou refusez.</li>
+<li>Revenez à l’application et déclenchez la lecture par un clic.</li>
+<li>Consultez le nom affiché, les compteurs et au maximum 20 vidéos publiques.</li>
+</ol>
+<p>La connexion ne sert qu’à lire. Jarvis Lite ne publie, ne modifie et ne supprime rien sur TikTok.</p>
+
+<h2>3. Après la lecture</h2>
+<p>Les résultats TikTok restent dans la mémoire de la page. Ils sont exclus des exports et ne sont pas transmis à l’IA.</p>
+
+<h2>4. Se déconnecter ou révoquer</h2>
+<div class="grid">
+<div class="card"><h3>Déconnexion locale</h3><p>Se fait dans Jarvis Lite et concerne la connexion conservée sur le PC. Elle ne révoque pas à elle seule l’autorisation chez TikTok.</p></div>
+<div class="card"><h3>Révocation TikTok</h3><p>Se fait dans les réglages de votre compte TikTok, à la rubrique des applications et services autorisés. Son intitulé peut varier.</p></div>
+</div>
+<p>Pour couper entièrement l’accès, effectuez les deux opérations.</p>
+</main>
+<footer><div class="wrap">
+<p><a href="confidentialite.html">Confidentialité</a> · <a href="conditions.html">Conditions</a></p>
+<p>Documentation de Jarvis Lite. Site sans JavaScript ni traceur ajouté.</p>
+</div></footer>
+</body>
+</html>
